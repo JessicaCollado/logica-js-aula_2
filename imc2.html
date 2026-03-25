@@ -1,0 +1,42 @@
+<meta charset="utf-8">
+
+<script>
+
+    
+    function pulaLinha() {
+
+        document.write('<br>');
+        document.write('<br>');
+
+    }
+
+    function mostra(frase){
+
+        document.write(frase);
+        pulaLinha();
+
+    }
+
+    function calculaImc(altura, peso) {
+
+        var imc = peso / (altura * altura);
+        return imc;
+        //O 'return' deixa disponível à esquerda da variável o resultado que foi calculado pela função!
+
+    }
+
+    //var pesoJessica = 76;
+    //var alturaJessica = 1.70;
+    //var pesoAmigo = 70;
+    //var alturaAmigo = 1.60;
+    var imcJessica = calculaImc (1.70, 76);
+    var imcCamila = calculaImc (1.60, 70);
+
+    mostra ('O imc da Jéssica é ' + imcJessica);
+    mostra ('O imc da Camila é ' + imcCamila);
+
+
+
+
+
+</script>

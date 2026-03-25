@@ -1,0 +1,28 @@
+<meta charset="utf-8">
+
+<script>
+
+    function pulaLinha(){
+
+        document.write('<br>')
+
+    }
+
+    function mostra (frase){
+
+        document.write(frase);
+        pulaLinha();
+
+    }
+
+    var novaGeracao = 28;
+    var anoHoje = 2023;
+    var quantidadeGeracoes = Math.round((anoHoje - 1500) / novaGeracao);
+
+    mostra (('Você sabia que se passaram ') + quantidadeGeracoes + (' gerações desde que os portugueses chegaram ao Brasil?!'));
+
+    pulaLinha()
+
+    mostra (('De acordo com as estatísticas, um casal tem filhos a cada ') + novaGeracao + ( ' anos no nosso país.')) 
+    
+</script>

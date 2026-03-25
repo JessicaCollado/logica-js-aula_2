@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+
+<meta charset="utf-8">
+
+<script>
+
+    
+    function pulaLinha() {
+
+        document.write('<br>');
+        document.write('<br>');
+
+    }
+
+    function mostra(frase){
+
+        document.write(frase);
+        pulaLinha()
+        alert(frase);
+
+    }
+    
+    var numeroPensado = Math.round(Math.random() * 10);
+    console.log(numeroPensado);
+
+    var tentativas = 1;
+
+    while(tentativas <= 3) {
+        
+        var chute = parseInt(prompt('Digite seu chute:'));
+
+        if (chute == numeroPensado) {
+
+            mostra('Você ACERTOU! O número pensado foi ' + numeroPensado + '.');
+            break;
+            //Tanto pode usar o break; como colocar o número final tentativas=4; (neste caso o numeroPensado era 4 ou usar o valor da variavel da condição tentativas para ela pare de repetir - neste caso é o 3 dentro do while) e o loop vai parar quando você acertar o número.
+
+        } else {
+        
+            mostra('Você ERROU! Tente de novo.');
+    
+        }
+
+        tentativas ++;
+    }
+
+    mostra('FIM');
+
+</script>

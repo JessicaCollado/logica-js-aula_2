@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+
+<meta charset="utf-8">
+
+<script>
+
+    
+    function pulaLinha() {
+
+        document.write('<br>');
+        document.write('<br>');
+
+    }
+
+    function mostra(frase){
+
+        document.write(frase);
+        pulaLinha();
+
+    }
+    
+    var chute = parseInt(prompt('Digite seu chute:'));
+
+    var numeroPensado = Math.round(Math.random() * 10);
+    console.log(numeroPensado);
+    
+    // == é igual;
+    // != é diferente;
+    // A condição if precisa receber o resultado de uma operação lógica dentro de seu parênteses. Além disso, é dentro do seu bloco que indicamos qual ou quais instruções serão executadas se a operação lógica der true. Veja que temos as duas chaves que iniciam e terminam o bloco if. A instrução else vem logo após o fechamento do bloco if. Assim como a instrução if, a else também possui seu bloco com as instruções que desejamos executar se a condição if receber false:
+
+    if (chute == numeroPensado) {
+
+        mostra('Você acertou!');
+    } else {
+
+        mostra('Você errou! O número pensado foi ' + numeroPensado + '.');        
+    }
+
+</script>

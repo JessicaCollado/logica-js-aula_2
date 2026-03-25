@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+
+<meta charset="utf-8">
+
+<Script>
+
+    function pulaLinha() {
+
+        document.write('<br><br>');
+    }
+
+    function mostra(frase) {
+
+        document.write(frase);
+        pulaLinha();
+    }
+
+    var idade = parseInt(prompt("Digite sua idade"));
+
+    //Para saber se um valor é NaN precisamos usar uma função específica, a isNaN. Essa função recebe um parâmetro e retorna true ou false caso o valor seja NaN ou não. Sabendo que a função isNaN recebe um parâmetro e retorna true caso o parâmetro passado seja NaN, qual das opções abaixo altera corretamente o código de Daniel para usar a função isNaN?
+    
+    while (isNaN(idade)) {
+        idade = parseInt(prompt("Digite sua idade"));
+    }
+
+    alert(idade);
+
+    //Outra forma seria fazer isNaN(idade) == true, mas não é necessário testar se true é igual a true, o resultado será true. É por isso que passamos direto para o while isNan(idade) que retorna já verdadeiro ou falso.
+
+</script>
